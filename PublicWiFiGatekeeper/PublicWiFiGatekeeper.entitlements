@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Required to read the current Wi-Fi SSID via CNCopyCurrentNetworkInfo -->
+	<key>com.apple.developer.networking.wifi-info</key>
+	<true/>
+	<!-- Required to programmatically join Wi-Fi networks via NEHotspotConfigurationManager -->
+	<key>com.apple.developer.networking.HotspotConfiguration</key>
+	<true/>
+	<!-- Required to handle captive portals and mark networks as authenticated -->
+	<key>com.apple.developer.networking.NetworkExtension</key>
+	<array>
+		<string>hotspot-helper</string>
+	</array>
+	<!-- App Sandbox -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+	<key>com.apple.security.network.client</key>
+	<true/>
+</dict>
+</plist>

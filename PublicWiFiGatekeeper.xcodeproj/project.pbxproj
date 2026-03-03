@@ -1,0 +1,510 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AF570811000000000000AA01 /* PublicWiFiGatekeeperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB01 /* PublicWiFiGatekeeperApp.swift */; };
+		AF570811000000000000AA02 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB02 /* ContentView.swift */; };
+		AF570811000000000000AA03 /* WiFiNetwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB03 /* WiFiNetwork.swift */; };
+		AF570811000000000000AA04 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB04 /* NetworkMonitor.swift */; };
+		AF570811000000000000AA05 /* WiFiProfileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB05 /* WiFiProfileManager.swift */; };
+		AF570811000000000000AA06 /* CaptivePortalManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB06 /* CaptivePortalManager.swift */; };
+		AF570811000000000000AA07 /* ReconnectionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB07 /* ReconnectionManager.swift */; };
+		AF570811000000000000AA08 /* NetworkListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB08 /* NetworkListView.swift */; };
+		AF570811000000000000AA09 /* NetworkDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB09 /* NetworkDetailView.swift */; };
+		AF570811000000000000AA10 /* CaptivePortalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB10 /* CaptivePortalView.swift */; };
+		AF570811000000000000AA11 /* AddNetworkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB11 /* AddNetworkView.swift */; };
+		AF570811000000000000AA12 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB12 /* SettingsView.swift */; };
+		AF570811000000000000AA13 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB13 /* Assets.xcassets */; };
+		AF570811000000000000AA20 /* PublicWiFiGatekeeperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF570811000000000000AB20 /* PublicWiFiGatekeeperTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AF570811000000000000AB01 /* PublicWiFiGatekeeperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PublicWiFiGatekeeperApp.swift; sourceTree = "<group>"; };
+		AF570811000000000000AB02 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AF570811000000000000AB03 /* WiFiNetwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiNetwork.swift; sourceTree = "<group>"; };
+		AF570811000000000000AB04 /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		AF570811000000000000AB05 /* WiFiProfileManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiProfileManager.swift; sourceTree = "<group>"; };
+		AF570811000000000000AB06 /* CaptivePortalManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptivePortalManager.swift; sourceTree = "<group>"; };
+		AF570811000000000000AB07 /* ReconnectionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReconnectionManager.swift; sourceTree = "<group>"; };
+		AF570811000000000000AB08 /* NetworkListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkListView.swift; sourceTree = "<group>"; };
+		AF570811000000000000AB09 /* NetworkDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkDetailView.swift; sourceTree = "<group>"; };
+		AF570811000000000000AB10 /* CaptivePortalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptivePortalView.swift; sourceTree = "<group>"; };
+		AF570811000000000000AB11 /* AddNetworkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddNetworkView.swift; sourceTree = "<group>"; };
+		AF570811000000000000AB12 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AF570811000000000000AB13 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AF570811000000000000AB14 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AF570811000000000000AB15 /* PublicWiFiGatekeeper.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PublicWiFiGatekeeper.entitlements; sourceTree = "<group>"; };
+		AF570811000000000000AB16 /* PublicWiFiGatekeeper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PublicWiFiGatekeeper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF570811000000000000AB20 /* PublicWiFiGatekeeperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PublicWiFiGatekeeperTests.swift; sourceTree = "<group>"; };
+		AF570811000000000000AB21 /* PublicWiFiGatekeeperTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PublicWiFiGatekeeperTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AF570811000000000000AC01 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF570811000000000000AC02 /* Frameworks (Tests) */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AF570811000000000000AD00 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				AF570811000000000000AD01 /* PublicWiFiGatekeeper */,
+				AF570811000000000000AD05 /* PublicWiFiGatekeeperTests */,
+				AF570811000000000000AD09 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AF570811000000000000AD01 /* PublicWiFiGatekeeper */ = {
+			isa = PBXGroup;
+			children = (
+				AF570811000000000000AB01 /* PublicWiFiGatekeeperApp.swift */,
+				AF570811000000000000AB02 /* ContentView.swift */,
+				AF570811000000000000AD02 /* Models */,
+				AF570811000000000000AD03 /* Services */,
+				AF570811000000000000AD04 /* Views */,
+				AF570811000000000000AB13 /* Assets.xcassets */,
+				AF570811000000000000AB14 /* Info.plist */,
+				AF570811000000000000AB15 /* PublicWiFiGatekeeper.entitlements */,
+			);
+			name = PublicWiFiGatekeeper;
+			path = PublicWiFiGatekeeper;
+			sourceTree = "<group>";
+		};
+		AF570811000000000000AD02 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AF570811000000000000AB03 /* WiFiNetwork.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AF570811000000000000AD03 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AF570811000000000000AB04 /* NetworkMonitor.swift */,
+				AF570811000000000000AB05 /* WiFiProfileManager.swift */,
+				AF570811000000000000AB06 /* CaptivePortalManager.swift */,
+				AF570811000000000000AB07 /* ReconnectionManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AF570811000000000000AD04 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AF570811000000000000AB08 /* NetworkListView.swift */,
+				AF570811000000000000AB09 /* NetworkDetailView.swift */,
+				AF570811000000000000AB10 /* CaptivePortalView.swift */,
+				AF570811000000000000AB11 /* AddNetworkView.swift */,
+				AF570811000000000000AB12 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AF570811000000000000AD05 /* PublicWiFiGatekeeperTests */ = {
+			isa = PBXGroup;
+			children = (
+				AF570811000000000000AB20 /* PublicWiFiGatekeeperTests.swift */,
+			);
+			name = PublicWiFiGatekeeperTests;
+			path = PublicWiFiGatekeeperTests;
+			sourceTree = "<group>";
+		};
+		AF570811000000000000AD09 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AF570811000000000000AB16 /* PublicWiFiGatekeeper.app */,
+				AF570811000000000000AB21 /* PublicWiFiGatekeeperTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AF570811000000000000AE01 /* PublicWiFiGatekeeper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF570811000000000000AF01 /* Build configuration list for PBXNativeTarget "PublicWiFiGatekeeper" */;
+			buildPhases = (
+				AF570811000000000000AC01 /* Frameworks */,
+				AF570811000000000000AE10 /* Sources */,
+				AF570811000000000000AE11 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PublicWiFiGatekeeper;
+			productName = PublicWiFiGatekeeper;
+			productReference = AF570811000000000000AB16 /* PublicWiFiGatekeeper.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AF570811000000000000AE02 /* PublicWiFiGatekeeperTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF570811000000000000AF02 /* Build configuration list for PBXNativeTarget "PublicWiFiGatekeeperTests" */;
+			buildPhases = (
+				AF570811000000000000AC02 /* Frameworks (Tests) */,
+				AF570811000000000000AE20 /* Sources (Tests) */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF570811000000000000AE30 /* PBXTargetDependency */,
+			);
+			name = PublicWiFiGatekeeperTests;
+			productName = PublicWiFiGatekeeperTests;
+			productReference = AF570811000000000000AB21 /* PublicWiFiGatekeeperTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AF570811000000000000A000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					AF570811000000000000AE01 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					AF570811000000000000AE02 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = AF570811000000000000AE01;
+					};
+				};
+			};
+			buildConfigurationList = AF570811000000000000AF00 /* Build configuration list for PBXProject "PublicWiFiGatekeeper" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AF570811000000000000AD00 /* Root */;
+			productRefGroup = AF570811000000000000AD09 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AF570811000000000000AE01 /* PublicWiFiGatekeeper */,
+				AF570811000000000000AE02 /* PublicWiFiGatekeeperTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AF570811000000000000AE11 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF570811000000000000AA13 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AF570811000000000000AE10 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF570811000000000000AA01 /* PublicWiFiGatekeeperApp.swift in Sources */,
+				AF570811000000000000AA02 /* ContentView.swift in Sources */,
+				AF570811000000000000AA03 /* WiFiNetwork.swift in Sources */,
+				AF570811000000000000AA04 /* NetworkMonitor.swift in Sources */,
+				AF570811000000000000AA05 /* WiFiProfileManager.swift in Sources */,
+				AF570811000000000000AA06 /* CaptivePortalManager.swift in Sources */,
+				AF570811000000000000AA07 /* ReconnectionManager.swift in Sources */,
+				AF570811000000000000AA08 /* NetworkListView.swift in Sources */,
+				AF570811000000000000AA09 /* NetworkDetailView.swift in Sources */,
+				AF570811000000000000AA10 /* CaptivePortalView.swift in Sources */,
+				AF570811000000000000AA11 /* AddNetworkView.swift in Sources */,
+				AF570811000000000000AA12 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF570811000000000000AE20 /* Sources (Tests) */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF570811000000000000AA20 /* PublicWiFiGatekeeperTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AF570811000000000000AE30 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AF570811000000000000AE01 /* PublicWiFiGatekeeper */;
+			targetProxy = AF570811000000000000AE31 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXContainerItemProxy section */
+		AF570811000000000000AE31 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF570811000000000000A000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AF570811000000000000AE01;
+			remoteInfo = PublicWiFiGatekeeper;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin XCBuildConfiguration section */
+		AF570811000000000000AF10 /* Debug (Project) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AF570811000000000000AF11 /* Release (Project) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AF570811000000000000AF20 /* Debug (App Target) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PublicWiFiGatekeeper/PublicWiFiGatekeeper.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PublicWiFiGatekeeper/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.publicwifi.gatekeeper;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AF570811000000000000AF21 /* Release (App Target) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PublicWiFiGatekeeper/PublicWiFiGatekeeper.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PublicWiFiGatekeeper/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.publicwifi.gatekeeper;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AF570811000000000000AF30 /* Debug (Tests) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.publicwifi.gatekeeper.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PublicWiFiGatekeeper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PublicWiFiGatekeeper";
+			};
+			name = Debug;
+		};
+		AF570811000000000000AF31 /* Release (Tests) */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.publicwifi.gatekeeper.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PublicWiFiGatekeeper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PublicWiFiGatekeeper";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AF570811000000000000AF00 /* Build configuration list for PBXProject "PublicWiFiGatekeeper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF570811000000000000AF10 /* Debug */,
+				AF570811000000000000AF11 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF570811000000000000AF01 /* Build configuration list for PBXNativeTarget "PublicWiFiGatekeeper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF570811000000000000AF20 /* Debug */,
+				AF570811000000000000AF21 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF570811000000000000AF02 /* Build configuration list for PBXNativeTarget "PublicWiFiGatekeeperTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF570811000000000000AF30 /* Debug */,
+				AF570811000000000000AF31 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = AF570811000000000000A000 /* Project object */;
+}
